@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国功夫足球_功夫足球青训营_功夫足球训练基地</title>
+<meta name="description" content="中国功夫足球官方网站，介绍功夫足球训练基地、青少年青训课程、功夫足球联赛赛程与教练团队，体验武术与足球结合的特色训练。">
+<meta name="keywords" content="中国功夫足球,功夫足球青训营,功夫足球训练基地">
+<meta name="theme-color" content="#12507b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312507b'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23e8b53a' stroke-width='4'/%3E%3Cpath d='M32 16v32M16 32h32' stroke='%23e8b53a' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{
+  --blue:#12507b;
+  --blue-dark:#0b3352;
+  --blue-soft:#e6f0f6;
+  --gold:#e8b53a;
+  --gold-dark:#b8871b;
+  --ink:#1d2b36;
+  --muted:#5c6f7d;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --line:#dbe5ec;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,80,123,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue);text-decoration:none}
+a:hover,a:focus{color:var(--gold-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#1a1a1a;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1.05rem,1rem + .6vw,1.35rem);color:var(--blue-dark);letter-spacing:.02em}
+.logo .mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--blue),var(--blue-dark));
+  display:grid;place-items:center;color:var(--gold);font-size:1.05rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus{background:var(--blue-soft);color:var(--blue-dark);text-decoration:none}
+nav a.active{background:var(--blue);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,var(--blue-dark) 0%,var(--blue) 55%,#1f7ba8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,181,58,.32),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.4rem,6vw,4.6rem) 0;display:grid;gap:1.8rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{font-size:clamp(1.8rem,1.2rem + 2.6vw,2.9rem);line-height:1.25;margin:0 0 .8rem;letter-spacing:.01em}
+.hero h1 span{color:var(--gold)}
+.hero p{margin:0 0 1.2rem;color:#dcecf5;max-width:46ch}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.2rem .7rem;border-radius:999px;font-size:.82rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.7rem 1.35rem;border-radius:11px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--gold);color:#1a1a1a}
+.btn-primary:hover{background:#f6c968;transform:translateY(-2px);box-shadow:0 8px 18px rgba(232,181,58,.35);text-decoration:none;color:#1a1a1a}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.9rem;text-align:center}
+.hero-stats b{display:block;color:var(--gold);font-size:1.15rem}
+.hero-stats small{color:#cfe4ef;font-size:.72rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{margin-bottom:1.6rem;max-width:60ch}
+.sec-head h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,1.9rem);margin:0 0 .5rem;color:var(--blue-dark);position:relative;padding-left:.85rem}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.3em;bottom:.3em;width:5px;border-radius:4px;background:var(--gold)}
+.sec-head p{margin:0;color:var(--muted);font-size:.97rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(18,80,123,.16);border-color:#b7d2e2}
+.card img{aspect-ratio:16/10;object-fit:cover;background:var(--blue-soft)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.06rem;color:var(--blue-dark)}
+.card p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{background:var(--blue-soft);color:var(--blue-dark);border-radius:999px;padding:.1rem .65rem;font-size:.76rem;font-weight:600}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.6rem;gap:.5rem}
+.ico-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  padding:.22rem .7rem;font:inherit;font-size:.82rem;color:var(--ink);transition:all .18s;
+}
+.ico-btn:hover{border-color:var(--blue);color:var(--blue)}
+.ico-btn.liked{background:#fdeaea;border-color:#e8a1a1;color:#b73434}
+.ico-btn.saved{background:#e9f6ea;border-color:#9fd3a4;color:#2f7a3a}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.2rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:.35rem .95rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--blue);color:var(--blue)}
+.chip.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  font:inherit;font-size:.9rem;padding:.4rem .8rem;border:1px solid var(--line);border-radius:10px;
+  min-width:190px;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a5b1}
+.empty-note{color:var(--muted);font-size:.93rem;padding:1rem 0;display:none}
+.empty-note.show{display:block}
+
+/* match list */
+.match-list{display:grid;gap:.75rem}
+.match{
+  display:grid;grid-template-columns:92px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.match:hover{border-color:#b7d2e2;box-shadow:var(--shadow)}
+.match .date{font-weight:800;color:var(--blue);font-size:.95rem}
+.match .date small{display:block;color:var(--muted);font-weight:500;font-size:.76rem}
+.match h3{margin:0;font-size:1rem}
+.match p{margin:.2rem 0 0;font-size:.86rem;color:var(--muted)}
+.match .score{font-weight:800;color:var(--blue-dark);font-size:1.05rem;white-space:nowrap}
+
+/* coach */
+.coach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
+.coach{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;
+  transition:transform .2s,box-shadow .2s;
+}
+.coach:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.coach img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .6rem;border:3px solid var(--blue-soft)}
+.coach h3{margin:0 0 .2rem;font-size:1.02rem;color:var(--blue-dark)}
+.coach p{margin:0;font-size:.86rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.6rem;max-width:840px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#b7d2e2}
+summary{cursor:pointer;font-weight:700;color:var(--blue-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--gold-dark);font-weight:900}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.93rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--blue-dark),var(--blue));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.25rem,1rem + 1vw,1.75rem)}
+.cta p{margin:0;color:#d3e6f1;font-size:.95rem}
+
+/* footer */
+footer{background:#0a2c46;color:#c7dbe8;padding:2.4rem 0 1.2rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.4rem;margin-bottom:1.6rem}
+footer h4{color:#fff;margin:0 0 .6rem;font-size:.98rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+footer a{color:#c7dbe8}
+footer a:hover{color:var(--gold)}
+.copyright{border-top:1px solid rgba(255,255,255,.15);padding-top:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#9fbccd;font-size:.83rem}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--blue-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--blue);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(18,80,123,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.4rem}
+  .hero p{max-width:none}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{width:100%}
+  nav ul{display:none;flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem;}
+  nav ul.open{display:flex}
+  nav a{padding:.6rem .8rem}
+  .bar{flex-wrap:wrap}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .match{grid-template-columns:1fr;gap:.4rem}
+  .match .score{text-align:left}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="中国功夫足球 首页">
+      <span class="mark" aria-hidden="true">功</span>
+      中国功夫足球
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">☰ 菜单</button>
+    <nav id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">理念</a></li>
+        <li><a href="#courses">课程</a></li>
+        <li><a href="#matches">联赛</a></li>
+        <li><a href="#coaches">教练团</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">报名</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">中国功夫足球：<span>武术筋骨</span>踢出足球新风格</h1>
+        <p>中国功夫足球把传统武术的身法、步法与足球技战术融于一体，从站桩基本功到对抗中的重心控制，为孩子和成人提供循序渐进的训练体系，让每一脚传球都稳、准、有力量。</p>
+        <div class="hero-tags">
+          <span>武术基本功</span><span>足球技术在身</span><span>小班教学</span><span>安全对抗</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">预约体验课</a>
+          <a class="btn btn-ghost" href="#courses">查看课程体系</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?auto=format&fit=crop&w=900&q=70"
+             alt="中国功夫足球训练场上青少年进行控球练习" width="900" height="675" loading="eager" decoding="async">
+        <div class="hero-stats">
+          <div><b>8</b><small>年教学沉淀</small></div>
+          <div><b>12</b><small>授权训练点</small></div>
+          <div><b>3600+</b><small>在训学员</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="about-title">什么是中国功夫足球</h2>
+        <p>我们相信身体控制是技术的前提。中国功夫足球不是把武术动作生硬地套进球场，而是提炼弓步、马步、转身、走圈等训练中的核心能力，反哺跑位、变向与对抗。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=800&q=70"
+               alt="功夫足球学员在球场练习低重心变向" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>低重心与平衡</h3>
+            <p>马步与弓步训练强化下肢稳定，学员在高速变向、贴身对抗中更容易保持身体平衡，减少无谓失误与摔倒。</p>
+            <div class="tag-row"><span class="tag">基本功</span><span class="tag">平衡</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70"
+               alt="教练指导学员进行功夫足球发力训练" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>整体发力与球感</h3>
+            <p>把腰胯发力机制嵌入传接球练习，长传、射门更有爆发力。功夫足球课程把球感训练与劲力训练同步推进。</p>
+            <div class="tag-row"><span class="tag">球感训练</span><span class="tag">发力</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=800&q=70"
+               alt="功夫足球训练中的步法移动与守势练习" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>步法移动与协同</h3>
+            <p>走圈、换步、闪转等步法练习提升小范围摆脱能力，团队配合时彼此间距更合理，出球路线更清晰。</p>
+            <div class="tag-row"><span class="tag">步法</span><span class="tag">团队配合</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" aria-labelledby="courses-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="courses-title">功夫足球训练课程体系</h2>
+        <p>按年龄与基础分为启蒙、进阶、竞技三个阶段，每个阶段都包含功夫基本功、足球技术、实战对抗与体能恢复四个模块。点击标签可筛选适合的课程。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="课程筛选">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" type="button" data-filter="kids" aria-pressed="false">少儿启蒙</button>
+        <button class="chip" type="button" data-filter="teen" aria-pressed="false">青少年进阶</button>
+        <button class="chip" type="button" data-filter="adult" aria-pressed="false">成人竞技</button>
+        <div class="search-box">
+          <label class="skip" for="course-search">搜索课程</label>
+          <input id="course-search" type="search" placeholder="搜索课程，如 控球 / 步法" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="course-grid">
+        <article class="card" data-cat="kids" data-keywords="控球 启蒙 儿童 基功">
+          <img src="https://images.unsplash.com/photo-1508344928928-7165b67de128?auto=format&fit=crop&w=800&q=70"
+               alt="少儿功夫足球启蒙班学员进行控球与站桩练习" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>少儿控球启蒙班（6-9岁）</h3>
+            <p>从站桩、原地颠球、脚内侧推球起步，用游戏化方式建立球感和注意力，每周两次，单次 60 分钟。</p>
+            <div class="tag-row"><span class="tag">少儿启蒙</span><span class="tag">控球</span></div>
+            <div class="meta">
+              <span>每周二、四 · 60 分钟</span>
+              <span class="actions">
+                <button class="ico-btn like-btn" type="button" aria-pressed="false">👍 <span class="num">128</span></button>
+                <button class="ico-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kids" data-keywords="步法 平衡 儿童 基础">
+          <img src="https://images.unsplash.com/photo-1624880357913-a8539238245b?auto=format&fit=crop&w=800&q=70"
+               alt="功夫足球少儿童步法与平衡训练现场" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>步法平衡基础班（7-10岁）</h3>
+            <p>围绕马步、弓步、换步设计协调性练习，配合绕杆与变向跑，帮助孩子在冲刺中保持稳定重心。</p>
+            <div class="tag-row"><span class="tag">少儿启蒙</span><span class="tag">步法</span></div>
+            <div class="meta">
+              <span>每周六 · 75 分钟</span>
+              <span class="actions">
+                <button class="ico-btn like-btn" type="button" aria-pressed="false">👍 <span class="num">96</span></button>
+                <button class="ico-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="teen" data-keywords="传接球 发力 青少年 进阶">
+          <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=800&q=70"
+               alt="青少年功夫足球进阶班开展传接球发力训练" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>传接球发力进阶班（11-15岁）</h3>
+            <p>学习腰胯带动下肢的整体发力，配合一二传配合与小范围对抗，提高出球速度与命中率。</p>
+            <div class="tag-row"><span class="tag">青少年进阶</span><span class="tag">发力</span></div>
+            <div class="meta">
+              <span>每周三、日 · 90 分钟</span>
+              <span class="actions">
+                <button class="ico-btn like-btn" type="button" aria-pressed="false">👍 <span class="num">204</span></button>
+                <button class="ico-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="teen" data-keywords="对抗 防守 转身 青少年">
+          <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=800&q=70"
+               alt="青少年学员在功夫足球对抗课中进行贴身防守" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>对抗与防守实战班（12-16岁）</h3>
+            <p>在规则化对抗中运用闪转腾挪，训练安全贴身防守与快速转身，强调动作规范与自我保护。</p>
+            <div class="tag-row"><span class="tag">青少年进阶</span><span class="tag">对抗</span></div>
+            <div class="meta">
+              <span>每周五 · 90 分钟</span>
+              <span class="actions">
+                <button class="ico-btn like-btn" type="button" aria-pressed="false">👍 <span class="num">167</span></button>
+                <button class="ico-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="adult" data-keywords="体能 射门 成人 竞技">
+          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=70"
+               alt="成人功夫足球竞技班进行射门与体能训练" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>成人竞技强化班（18岁以上）</h3>
+            <p>结合武术桩功与间歇跑提升心肺与爆发力，强化远射、头球与身体对抗，适合有基础的业余球员。</p>
+            <div class="tag-row"><span class="tag">成人竞技</span><span class="tag">射门</span></div>
+            <div class="meta">
+              <span>每周二、六 · 100 分钟</span>
+              <span class="actions">
+                <button class="ico-btn like-btn" type="button" aria-pressed="false">👍 <span class="num">241</span></button>
+                <button class="ico-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="adult" data-keywords="防守 柔韧 成人 恢复">
+          <img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=800&q=70"
+               alt="成人学员在功夫足球训练后进行拉伸恢复" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>柔韧与防护训练班（全年龄）</h3>
+            <p>以武术拉伸、关节活动度与落地缓冲技术为主，降低运动损伤风险，作为其他课程配套训练。</p>
+            <div class="tag-row"><span class="tag">成人竞技</span><span class="tag">恢复</span></div>
+            <div class="meta">
+              <span>每周日 · 60 分钟</span>
+              <span class="actions">
+                <button class="ico-btn like-btn" type="button" aria-pressed="false">👍 <span class="num">88</span></button>
+                <button class="ico-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="empty-note">没有找到匹配的课程，试试更换关键词，例如“步法”“控球”或“少儿”。</p>
+    </div>
+  </section>
+
+  <section id="matches" aria-labelledby="matches-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="matches-title">中国功夫足球联赛赛程与资讯</h2>
+        <p>联赛面向各训练点学员，按年龄分组进行循环赛，强调规则意识与安全对抗，每场比赛都配备专门的安全督导。</p>
+      </div>
+      <div class="match-list">
+        <article class="match">
+          <div class="date">12/20<small>2026 周日</small></div>
+          <div>
+            <h3>功夫足球少年组 · 东城训练点 vs 西城训练点</h3>
+            <p>场地：滨江体育公园 3 号场 · 全场低重心变向对抗，赛后安排动作复盘。</p>
+          </div>
+          <div class="score">3 : 2</div>
+        </article>
+        <article class="match">
+          <div class="date">12/27<small>2026 周日</small></div>
+          <div>
+            <h3>功夫足球青少年组 · 南岸训练点 vs 北湖训练点</h3>
+            <p>场地：城市足球中心 · 重点观察传接球发力与二过一配合质量。</p>
+          </div>
+          <div class="score">待赛</div>
+        </article>
+        <article class="match">
+          <div class="date">01/10<small>2027 周日</small></div>
+          <div>
+            <h3>功夫足球成人竞技组 · 春华队 vs 秋实队</h3>
+            <p>场地：体育学院副场 · 报名面向成人竞技班学员，需通过体能与防护测试。</p>
+          </div>
+          <div class="score">待赛</div>
+        </article>
+        <article class="match">
+          <div class="date">01/24<small>2027 周日</small></div>
+          <div>
+            <h3>功夫足球冬季邀请赛 · 八支队伍联合赛</h3>
+            <p>场地：滨江体育公园 · 采用小组循环加淘汰赛制，全程录像分析。</p>
+          </div>
+          <div class="score">待赛</div>
+        </article>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <div class="card-body">
+            <h3>2026 冬季集训纪实</h3>
+            <p>三周集训共完成 72 场对抗演练，学员在变向稳定性与出球速度上有明显提升。功夫足球冬季集训首次加入夜间灯光课，家长可现场观看。</p>
+            <div class="tag-row"><span class="tag">集训</span><span class="tag">资讯</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>功夫足球安全对抗规则更新</h3>
+            <p>新版规则细化贴身防守中的手部与脚部动作边界，并对护具佩戴作出明确要求，所有训练点已同步执行。</p>
+            <div class="tag-row"><span class="tag">规则</span><span class="tag">安全</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>学员成长分享：从颠球 3 个到 60 个</h3>
+            <p>十岁学员小周坚持站桩与颠球训练八个月，控球稳定性显著提升，如今已能在对抗中完成转身出球。</p>
+            <div class="tag-row"><span class="tag">学员故事</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="coaches" aria-labelledby="coaches-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="coaches-title">功夫足球教练团队</h2>
+        <p>教练均具备足球教学与武术训练双重背景，儿童课程老师同时持有青少年运动防护培训证明，关注动作质量而非一味追求强度。</p>
+      </div>
+      <div class="coach-grid">
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=300&q=70"
+               alt="功夫足球总教练陈明远头像" width="300" height="300" loading="lazy" decoding="async">
+          <h3>陈明远</h3>
+          <p>总教练 · 足球技术教学 12 年，长传与射门发力课程主创。</p>
+        </article>
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70"
+               alt="功夫足球少儿课程教练林静头像" width="300" height="300" loading="lazy" decoding="async">
+          <h3>林 静</h3>
+          <p>少儿课程主管 · 负责启蒙班与步法训练，擅长游戏化教学。</p>
+        </article>
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70"
+               alt="功夫足球对抗课程教练周立诚头像" width="300" height="300" loading="lazy" decoding="async">
+          <h3>周立诚</h3>
+          <p>对抗课程教练 · 专注安全对抗与防守技术，负责联赛执裁培训。</p>
+        </article>
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70"
+               alt="功夫足球体能与防护教练赵一鸣头像" width="300" height="300" loading="lazy" decoding="async">
+          <h3>赵一鸣</h3>
+          <p>体能与防护课程教练 · 设计柔韧拉伸与落地缓冲训练模块。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">关于中国功夫足球的常见问题</h2>
+        <p>家长与学员最关心的问题集中在这里，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>练习功夫足球会不会让动作变得“不标准”？</summary>
+          <p>不会。课程中的武术内容只用于身体控制与协调训练，足球技术的规范动作仍是主线。教练在每节课的训练复盘环节都会强调技术动作的准确度。</p>
+        </details>
+        <details>
+          <summary>没有武术基础可以直接报名吗？</summary>
+          <p>可以。所有武术基本功都从零开始教，启蒙班以一个学期为周期逐步建立马步、弓步与基本步法，不需要任何前置基础。</p>
+        </details>
+        <details>
+          <summary>对抗强度会不会太大、容易受伤？</summary>
+          <p>对抗环节按年龄分组并严格执行安全规则，必须佩戴护腿板，教练全程在场并向学员明确允许与禁止的动作范围，同时安排专门的落地缓冲训练。</p>
+        </details>
+        <details>
+          <summary>训练点分布在哪些地方？</summary>
+          <p>目前有 12 个授权训练点，覆盖主城区与近郊，均使用标准人造草皮或天然草场地，可提前预约到最近的训练点免费试听一节体验课。</p>
+        </details>
+        <details>
+          <summary>如何报名体验课？</summary>
+          <p>在页面下方点击“预约体验课”按钮，填写姓名与年龄段，工作人员会在一个工作日内联系确认场次。首次体验课程不收取费用，需自备运动鞋服。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">预约一节中国功夫足球体验课</h2>
+          <p>每期开班名额有限，先体验再决定。我们会根据孩子的年龄与基础推荐合适的班级，并安排教练一对一沟通训练目标。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#join">立即预约体验</a>
+          <button class="btn btn-ghost" type="button" id="share-btn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>中国功夫足球</h4>
+        <p>以武术身法夯实身体控制，以足球技术打磨实战能力，为各年龄学员提供系统、安全、可进阶的中国功夫足球训练。</p>
+      </div>
+      <div>
+        <h4>课程导航</h4>
+        <ul>
+          <li><a href="#courses">少儿控球启蒙班</a></li>
+          <li><a href="#courses">青少年进阶班</a></li>
+          <li><a href="#courses">成人竞技强化班</a></li>
+          <li><a href="#courses">柔韧与防护训练</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联赛资讯</h4>
+        <ul>
+          <li><a href="#matches">功夫足球联赛赛程</a></li>
+          <li><a href="#matches">冬季邀请赛</a></li>
+          <li><a href="#coaches">教练团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">预约体验课</a></li>
+          <li><a href="#about">训练理念</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 中国功夫足球训练基地 · 保留所有权利</span>
+      <span>功夫足球青训营 · 功夫足球训练基地</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="to-top" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.querySelector('.nav-toggle');
+  var navList=document.querySelector('#primary-nav ul');
+  if(toggle&&navList){
+    toggle.addEventListener('click',function(){
+      var open=navList.classList.toggle('open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+      toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+    });
+    navList.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        navList.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='☰ 菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#course-grid .card');
+  var searchInput=document.getElementById('course-search');
+  var emptyNote=document.getElementById('empty-note');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentFilter==='all'||card.dataset.cat===currentFilter);
+      var text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var qOk=(q===''||text.indexOf(q)>-1);
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+    searchInput.addEventListener('search',applyFilter);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      num.textContent=liked?(parseInt(num.textContent,10)+1):(parseInt(num.textContent,10)-1);
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'课程已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var shareBtn=document.getElementById('share-btn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可分享给朋友');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('to-top');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsOrganization",
+  "name":"中国功夫足球",
+  "alternateName":"中国功夫足球训练基地",
+  "url":"https://www.gongfuzuqiu.example/",
+  "description":"中国功夫足球官方网站，提供功夫足球训练基地、功夫足球青训营课程、联赛赛程与教练团队信息。",
+  "sport":"足球",
+  "areaServed":"中国大陆",
+  "numberOfEmployees":{"@type":"QuantitativeValue","value":26},
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Course","name":"少儿控球启蒙班"}},
+    {"@type":"Offer","itemOffered":{"@type":"Course","name":"青少年传接球发力进阶班"}},
+    {"@type":"Offer","itemOffered":{"@type":"Course","name":"成人竞技强化班"}}
+  ]
+}
+</script>
+</body>
+</html>
